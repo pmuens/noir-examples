@@ -9,7 +9,6 @@ echo "" > ./circuits/recursive/Prover.toml
 nargo compile --package inner
 bb write_vk -b ./target/inner.json -o ./target/inner_vk \
   --output_format bytes_and_fields \
-  --oracle_hash keccak \
   --recursive \
   --honk_recursion 1
 

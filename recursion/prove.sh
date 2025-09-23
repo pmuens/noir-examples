@@ -10,7 +10,6 @@ echo "x = 3\ny = 3" > ./circuits/inner/Prover.toml
 nargo execute --package inner inner_witness
 bb prove -b ./target/inner.json -w ./target/inner_witness -o ./target/inner_proof \
   --output_format bytes_and_fields \
-  --oracle_hash keccak \
   --recursive \
   --honk_recursion 1
 
